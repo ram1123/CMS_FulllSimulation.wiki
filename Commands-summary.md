@@ -1,3 +1,10 @@
+## 18 April 2024
+
+```bash
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000 --NOdownload --model HHbbgg --year 2018 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/HHTobbgg_Apr2024v3 
+--nJobs 100 --jobName UL18 --UseCustomNanoAOD
+```
+
 ## 10 April 2024
 
 ```bash
