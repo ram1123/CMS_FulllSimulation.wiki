@@ -1,3 +1,25 @@
+## 24 May 2024
+
+chore: Update config files for HHbbgg samples in different years
+
+- 2018
+
+```bash
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg --year 2018 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/HHTobbgg_Apr2024v4 --nJobs 50 --jobName UL2018 --UseCustomNanoAOD
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg --year 2018 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/HHTobbgg_Apr2024v4 --nJobs 50 --jobName UL2018 --UseCustomNanoAOD --NOdownload
+```
+
+- 2016pre
+
+```bash
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg --year 2016preVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/HHTobbgg_Apr2024v3 --nJobs 50 --jobName UL2016preVFP --UseCustomNanoAOD --NOdownload
+```
+
+- 2016post
+
+```bash
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg --year 2016postVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/HHTobbgg_Apr2024v3 --nJobs 50 --jobName UL2016postVFP --UseCustomNanoAOD --NOdownload
+```
 
 ## 22 April 2024
 
