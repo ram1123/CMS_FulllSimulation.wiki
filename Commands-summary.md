@@ -1,6 +1,57 @@
+## 21 November 2024
+
+- 2016preVFP
+
+```bash
+# Get the python configuration files
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2016preVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2016preVFP --UseCustomNanoAOD --run_exec
+
+# Update the python configuration files
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2016preVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2016preVFP --UseCustomNanoAOD --NOdownload --append_to_config_file
+
+# NOTE: Some of the information need to be updated manually in the python configuration files.
+
+# Get the condor submission files
+python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2016preVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2016preVFP --UseCustomNanoAOD --NOdownload
+
+# Submit the jobs to condor using the command given in the summary output from the above command.
+```
+
+- Get python configuration files for 2016postVFP, 2017, and 2018
+
+    ```bash
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2016postVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2016postVFP --UseCustomNanoAOD --run_exec
+    # 2017
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2017 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2017 --UseCustomNanoAOD --run_exec
+    # 2018
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2018 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2018 --UseCustomNanoAOD --run_exec
+    ```
+
+- Update the python configuration files for 2016postVFP, 2017, and 2018
+
+    ```bash
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2016postVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2016postVFP --UseCustomNanoAOD --NOdownload --append_to_config_file
+    # 2017
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2017 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2017 --UseCustomNanoAOD --NOdownload --append_to_config_file
+    # 2018
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2018 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2018 --UseCustomNanoAOD --NOdownload --append_to_config_file
+    ```
+
+- Get the condor submission files for 2016postVFP, 2017, and 2018 (#TODO: When the condor node becomes available, run following commands to submit the jobs, 21 Nov 2024 at 20:24)
+
+    ```bash
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2016postVFP --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2016postVFP --UseCustomNanoAOD --NOdownload
+    # 2017
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2017 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2017 --UseCustomNanoAOD --NOdownload
+    # 2018
+    python3 GetFullSimScriptsFromMCCM.py --nevents 2000  --model HHbbgg_Graviton --year 2018 --outDir /eos/user/r/rasharma/post_doc_ihep/double-higgs/nanoAODnTuples/Graviton_HHTobbgg_Nov2024v1 --nJobs 50 --jobName Graviton_HHbbgg_UL2018 --UseCustomNanoAOD --NOdownload
+    ```
+
+
+
 ## 24 May 2024
 
-chore: Update config files for HHbbgg samples in different years
+**NOTE:** Remeber to change both output directory path and job name, when submit next time.
 
 - 2018
 
